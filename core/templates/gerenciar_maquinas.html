@@ -1,0 +1,21 @@
+{% extends 'index.html' %}
+{% block content %}
+<div>
+    <h2>Gerenciamento de Máquinas</h2>
+    {% for maquina in maquinas %}
+        <div class="block">
+            <strong>
+                Nome da máquina: {{ maquina.nome_maquina }} <br>
+                Numero de patrimônio: {{ maquina.numero_patrimonio }} <br>
+                Modelo da máquina: {{ maquina.modelo }}<br>
+                Setor: {{ maquina.setor_maquina }}<br>
+                Colaborador Responsável: {{ maquina.colaborador_responsavel }}<br>
+            </strong>
+            <a href="{% url 'editar_maquina' maquina.id %}">Editar maquina</a>
+            <a href="{% url 'excluir_maquina' maquina.id %}">Excluir Maquina</a>
+        </div>
+    {% empty %}
+        Nenhuma Máquina!
+    {% endfor %}
+</div>
+{% endblock %}

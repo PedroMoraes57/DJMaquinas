@@ -1,0 +1,12 @@
+{% extends 'index.html' %}
+{% block content %}
+    <div class="block">
+        <h2>Você deseja mesmo exluir essa máquina?</h2>
+        <form method="post">
+            {% csrf_token %}
+            {{ form.as_p }}
+            <button type="submit">Confirmar Exclusão</button>
+            <a href="{% url 'gerenciar_maquinas' %}">Voltar</a>
+        </form>
+    </div>
+{% endblock %}

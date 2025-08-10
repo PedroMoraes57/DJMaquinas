@@ -1,0 +1,20 @@
+{% extends 'index.html' %}
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Cadastro de Colaboradores</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+</head>
+{% block content %}
+<body>
+    <h1>Cadastro de Colaborador</h1>
+    <form method="post">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit">Cadastrar Colaborador</button>
+    </form>
+    </body>
+{% endblock %}
+</html>

@@ -1,0 +1,25 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Gerenciamento de Máquina SENAI</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' type='text/css' media='screen' href='{% static "css/main.css" %}'>
+</head>
+<body>
+    <header>
+        <nav class="links">
+            <a href="{% url 'cadastro_colaborador' %}">Cadastrar Colaborador</a>
+            <a href="{% url 'cadastro_maquina' %}">Cadastrar Máquina</a>
+            <a href="{% url 'gerenciar_maquinas' %}">Gerenciar Máquinas</a>
+        </nav>
+    </header>
+    {% block content %}
+    {% endblock %}
+    <footer>
+        <p>Desenvolvido por: Pedro Henrique Ferreira Moraes</p>
+    </footer>
+</body>
+</html>
