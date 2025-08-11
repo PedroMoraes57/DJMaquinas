@@ -36,5 +36,3 @@ Ele permite:
 - HTML5, CSS3 e JavaScript
 
 ---
-
-## 📂 Estrutura do Projeto
